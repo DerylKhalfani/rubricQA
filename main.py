@@ -37,6 +37,7 @@ def latest_run() -> str:
         raise SystemExit(f"No grading runs found in {OUTPUT_PATH}")
     return runs[-1].stem
 
+
 def grade() -> str:
     """Step 1: grade the golden set with the model. """
     output_file_path = model_grading(LABELS_PATH=LABELS_PATH, RAW_PATH=RAW_PATH, RUBRIC_PATH=RUBRIC_PATH, 
